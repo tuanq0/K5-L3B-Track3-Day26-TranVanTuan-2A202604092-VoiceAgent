@@ -14,7 +14,10 @@
   {"question": "chuyển nhà có chuyển mạng được không", "expect": "Tôi chuyển nhà thì có chuyển được đường truyền không?"},
   {"question": "muốn đổi gói cước được không", "expect": "Có thể đổi gói cước không?"},
   {"question": "muốn hủy hợp đồng thì làm sao", "expect": "Tôi muốn hủy hợp đồng thì làm thế nào?"},
-  {"question": "giá kim cương hôm nay bao nhiêu", "expect": null},
+  {"question": "giá vàng hôm nay bao nhiêu", "expect": null},
   {"question": "thời tiết Hà Nội ngày mai", "expect": null},
-  {"question": "công thức nấu phở bò", "expect": null}
+  {"question": "công thức nấu phở bò", "expect": null},
+  {"question": "cong ty minh can hoa don do thi xin o dau", "expect": "Tôi cần xuất hóa đơn VAT cho công ty thì làm sao?"},
+  {"question": "đi du lịch một tháng, có khóa tạm mạng được không", "expect": "Có thể tạm ngưng dịch vụ khi đi vắng không?"},
+  {"question": "goi cuoc 4g dien thoai cua vietnet gia bao nhieu", "expect": null}
 ]
